@@ -3,12 +3,29 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Deepak B P — backend engineer, Bengaluru</title>
-<meta name="description" content="Deepak B P builds backend systems in Go and Python: identity graphs, streaming pipelines and agents that explain themselves.">
-<meta property="og:title" content="Deepak B P — backend engineer">
-<meta property="og:description" content="Backend systems in Go and Python: identity graphs, streaming pipelines and agents that explain themselves.">
-<meta property="og:type" content="website">
+<title>Deepak B P — backend and AI systems engineer, Bengaluru</title>
+<meta name="description" content="Deepak B P builds backend and AI systems in Go and Python: identity graphs, streaming pipelines, and agents that have to explain what they know.">
+<link rel="canonical" href="https://bpdeepak.github.io/">
+<meta name="author" content="Deepak B P">
 <meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#faf8f3" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#131210" media="(prefers-color-scheme: dark)">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Deepak B P">
+<meta property="og:locale" content="en_IN">
+<meta property="og:url" content="https://bpdeepak.github.io/">
+<meta property="og:title" content="Deepak B P — backend and AI systems engineer">
+<meta property="og:description" content="Backend and AI systems in Go and Python: identity graphs, streaming pipelines, and agents that have to explain what they know.">
+<meta property="og:image" content="https://bpdeepak.github.io/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Deepak B P, backend and AI systems engineer in Bengaluru">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Deepak B P — backend and AI systems engineer">
+<meta name="twitter:description" content="Backend and AI systems in Go and Python: identity graphs, streaming pipelines, and agents that have to explain what they know.">
+<meta name="twitter:image" content="https://bpdeepak.github.io/og.png">
+
 <script>
 (function(){
   try {
@@ -19,19 +36,33 @@
 })();
 </script>
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif&family=Inter:wght@400;500&display=swap">
+<link rel="apple-touch-icon" href="og.png">
+<link rel="preload" href="instrument-serif-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="inter-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="styles.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Deepak B P",
+  "url": "https://bpdeepak.github.io/",
+  "jobTitle": "Backend and AI systems engineer",
+  "address": { "@type": "PostalAddress", "addressLocality": "Bengaluru", "addressCountry": "IN" },
+  "alumniOf": { "@type": "CollegeOrUniversity", "name": "Ramaiah Institute of Technology" },
+  "sameAs": ["https://github.com/bpdeepak", "https://www.linkedin.com/in/bp-deepak"],
+  "knowsAbout": ["Go", "Python", "distributed systems", "streaming data", "knowledge graphs", "retrieval-augmented generation"]
+}
+</script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 
 <header class="top wrap">
   <a class="brand" href="#top">bpdeepak</a>
-  <nav class="nav">
+  <nav class="nav" aria-label="Sections">
     <a href="#work">Work</a>
-    <a href="#how">How</a>
+    <a href="#publication">Paper</a>
+    <a href="#skills">Skills</a>
     <a href="#contact">Contact</a>
     <button class="toggle" id="theme" type="button" aria-pressed="false" aria-label="Switch to dark theme">
       <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.4v2.2M12 19.4v2.2M2.4 12h2.2M19.4 12h2.2M5.2 5.2l1.6 1.6M17.2 17.2l1.6 1.6M18.8 5.2l-1.6 1.6M6.8 17.2l-1.6 1.6"/></svg>
@@ -45,12 +76,14 @@
   <section class="hero" id="top">
     <p class="eyebrow">Bengaluru, India</p>
     <h1>Deepak B&nbsp;P</h1>
-    <p class="lede">I build backend systems in Go and Python: event-driven graphs, streaming pipelines, and agents that have to explain what they know.</p>
+    <p class="lede">I build backend and AI systems in Go and Python: event-driven graphs, streaming pipelines, and agents that have to explain what they know.</p>
     <p class="hero-links">
-      <a href="https://github.com/bpdeepak">GitHub</a>
-      <a href="https://uigs.vercel.app">UIGS, running live</a>
+      <a href="https://github.com/bpdeepak" target="_blank" rel="noopener noreferrer">GitHub</a>
+      <a href="https://www.linkedin.com/in/bp-deepak" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      <a href="mailto:deepakbp1817@gmail.com">Email</a>
+      <a href="resume.pdf" download>Résumé (PDF)</a>
     </p>
-    <p class="stack">Go · Python · Java · Postgres · Kafka · Neo4j</p>
+    <p class="stack">Go · Python · Java · PostgreSQL · Kafka · Neo4j</p>
   </section>
 
   <section class="section" id="work">
@@ -61,9 +94,10 @@
         <span class="idx">01</span>
         <h3>Unified Identity Graph System</h3>
       </div>
-      <p>An identity graph built from W3C Verifiable Credentials. Each credential breaks into atomic claims, so every fact shows which issuer stands behind it, and where two credentials disagree the user decides. Writes go through a transactional outbox, so the graph can be rebuilt from the audit log.</p>
-      <p class="meta">Go · Next.js · Neo4j · RabbitMQ · Postgres · Redis</p>
-      <p class="links"><a href="https://uigs.vercel.app">Live <span aria-hidden="true">↗</span></a><a href="https://github.com/bpdeepak/UIGS">Source</a></p>
+      <p class="status"><span class="dot live" aria-hidden="true"></span>Live · phases 1&ndash;4 complete</p>
+      <p>An identity graph built from W3C Verifiable Credentials. Each credential breaks into atomic claims, so every fact shows which issuer stands behind it, and where two credentials disagree the user decides. Writes go through a transactional outbox, so the graph can be rebuilt from the audit log. Phase 4 added link scoring, an assistant and an eval suite.</p>
+      <p class="meta">Go · Next.js · GraphQL · Neo4j · RabbitMQ · Postgres · Redis</p>
+      <p class="links"><a href="https://uigs.vercel.app" target="_blank" rel="noopener noreferrer">Live <span aria-hidden="true">↗</span></a><a href="https://github.com/bpdeepak/UIGS" target="_blank" rel="noopener noreferrer">Source</a></p>
     </article>
 
     <article class="item">
@@ -71,9 +105,10 @@
         <span class="idx">02</span>
         <h3>Adaptive Business Intelligence</h3>
       </div>
-      <p>Real-time analytics on e-commerce data. Order history replays onto Redpanda, Go consumers compute one-minute metrics with online anomaly detection, and four gradient-boosted models score demand, churn, fraud and bots, each prediction carrying a SHAP explanation. What it proposes waits for a person to approve.</p>
-      <p class="meta">Go · Python · Postgres · Redpanda · MinIO · LightGBM · SHAP</p>
-      <p class="links"><a href="https://github.com/bpdeepak/adaptive-business-intelligence">Source</a></p>
+      <p class="status"><span class="dot" aria-hidden="true"></span>Complete · phases 0&ndash;4</p>
+      <p>Real-time analytics on e-commerce data. Order history replays onto Redpanda, Go consumers compute one-minute metrics with online anomaly detection, and four gradient-boosted models score demand, churn, fraud and bots, each prediction carrying a SHAP explanation. A local LLM answers only from numbers it observed or derived, and whatever the system proposes waits for a person to approve.</p>
+      <p class="meta">Go · Python · dbt · gRPC · Redpanda · Postgres · LightGBM · SHAP</p>
+      <p class="links"><a href="https://github.com/bpdeepak/adaptive-business-intelligence" target="_blank" rel="noopener noreferrer">Source</a><a href="https://ieeexplore.ieee.org/document/11448870/" target="_blank" rel="noopener noreferrer">Paper <span aria-hidden="true">↗</span></a></p>
     </article>
 
     <article class="item">
@@ -81,9 +116,10 @@
         <span class="idx">03</span>
         <h3>Athena</h3>
       </div>
-      <p>LangGraph agents read Jira and Azure DevOps events, keep a living Neo4j graph of the program beside a Pinecone index, and draft risk alerts for someone to approve. Gemini while developing, a local Llama 3 through Ollama for air-gapped demos.</p>
+      <p class="status"><span class="dot" aria-hidden="true"></span>In development · final-year project</p>
+      <p>LangGraph agents read Jira and Azure DevOps events, keep a living Neo4j graph of the program beside a Pinecone index, and draft risk alerts for someone to approve. A fault-injection simulator exercises the agents; Gemini while developing, a local Llama 3 through Ollama for air-gapped demos.</p>
       <p class="meta">Python · LangGraph · FastAPI · Neo4j · Pinecone · Next.js</p>
-      <p class="links"><a href="https://github.com/bpdeepak/Athena">Source</a></p>
+      <p class="links"><a href="https://github.com/bpdeepak/Athena" target="_blank" rel="noopener noreferrer">Source</a></p>
     </article>
 
     <article class="item">
@@ -91,9 +127,29 @@
         <span class="idx">04</span>
         <h3>Ethical Sourcing &amp; Provenance Platform</h3>
       </div>
+      <p class="status"><span class="dot" aria-hidden="true"></span>In progress · phase 2c of 8</p>
       <p>Microservices that trace a product from raw material to finished good: supplier trust scores that move only through events, a hash-chained ledger on every write, and a trace that walks a garment back to the cotton. At phase 2c of 8, so compliance, document AI and the ML services are still ahead.</p>
       <p class="meta">Java · Spring Boot · Kafka · Keycloak · Kubernetes · React</p>
-      <p class="links"><a href="https://github.com/bpdeepak/Ethical-Sourcing-Provenance-Platform">Source</a></p>
+      <p class="links"><a href="https://github.com/bpdeepak/Ethical-Sourcing-Provenance-Platform" target="_blank" rel="noopener noreferrer">Source</a></p>
+    </article>
+  </section>
+
+  <section class="section" id="experience">
+    <h2 class="label">Experience</h2>
+    <div class="exp">
+      <p class="exp-role">Software Engineer, Nouveau Labs</p>
+      <p class="exp-meta">Bengaluru · Aug 2026 to present · joined as an intern in Apr 2026</p>
+      <p class="exp-body">Backend on a cloud contact-centre platform in Go and Python. Closed cross-tenant data access across eight services, moving SDK token verification server-side with algorithm pinning and constant-time HMAC, and fixed race conditions in live call state by replacing Redis read-modify-write cycles with WATCH/MULTI transactions across three services.</p>
+    </div>
+  </section>
+
+  <section class="section" id="publication">
+    <h2 class="label">Publication</h2>
+    <article class="item pub">
+      <h3><a href="https://ieeexplore.ieee.org/document/11448870/" target="_blank" rel="noopener noreferrer">Adaptive Business Intelligence for Enhanced E-commerce Decision-Making in the Data Deluge Era</a></h3>
+      <p class="meta">2025 2nd International Conference on Recent Trends in Electrical, Electronics and Computing Technologies (ICRTEECT) · IEEE · 30 Oct 2025 · pp. 1&ndash;6</p>
+      <p>With Darshan A. Naik, Aditya GS, Chandan HK and Gaurav Kumar. The paper describes the streaming analytics architecture behind Adaptive Business Intelligence.</p>
+      <p class="links"><a href="https://ieeexplore.ieee.org/document/11448870/" target="_blank" rel="noopener noreferrer">IEEE Xplore <span aria-hidden="true">↗</span></a><a href="https://doi.org/10.1109/ICRTEECT67512.2025.11448870" target="_blank" rel="noopener noreferrer">doi:10.1109/ICRTEECT67512.2025.11448870</a></p>
     </article>
   </section>
 
@@ -115,24 +171,66 @@
     </dl>
   </section>
 
+  <section class="section" id="skills">
+    <h2 class="label">Technical skills</h2>
+    <dl class="skills">
+      <div>
+        <dt>Languages</dt>
+        <dd>Go, Python, Java, TypeScript, Lua, SQL</dd>
+      </div>
+      <div>
+        <dt>Backend</dt>
+        <dd>Gin, Flask, FastAPI, SQLAlchemy, Alembic, REST, Server-Sent Events, gRPC, GraphQL, JWT</dd>
+      </div>
+      <div>
+        <dt>Data &amp; messaging</dt>
+        <dd>Redis, MySQL, PostgreSQL, Neo4j, Pinecone, Redpanda, RabbitMQ, dbt</dd>
+      </div>
+      <div>
+        <dt>AI / ML</dt>
+        <dd>LangGraph, RAG, Ollama, Llama 3, Gemini, LLM evaluations, XGBoost, LightGBM, SHAP</dd>
+      </div>
+      <div>
+        <dt>Real-time communications</dt>
+        <dd>SIP, XMPP, IVR, Jitsi (Jigasi, Prosody), FreeSWITCH</dd>
+      </div>
+      <div>
+        <dt>Tools &amp; infrastructure</dt>
+        <dd>Docker, Kubernetes (EKS debugging), AWS, Linux/systemd, GitHub Actions, React, Claude Code</dd>
+      </div>
+    </dl>
+  </section>
+
+  <section class="section" id="education">
+    <h2 class="label">Education</h2>
+    <div class="edu">
+      <p class="edu-school">Ramaiah Institute of Technology</p>
+      <p class="edu-degree">B.E. Computer Science and Engineering</p>
+      <p class="edu-meta">Bengaluru · 2022&ndash;2026 · CGPA 8.73</p>
+    </div>
+  </section>
+
   <section class="section" id="more">
     <h2 class="label">Also on GitHub</h2>
     <ul class="more">
-      <li><a href="https://github.com/bpdeepak/XSS_Scanner">XSS Scanner</a><span>A Django scanner for reflected and stored XSS, shipped with a deliberately vulnerable app to test it against.</span></li>
-      <li><a href="https://github.com/bpdeepak/GenAI-Classroom-Attendance-System">Classroom Attendance</a><span>FastAPI and Next.js: face recognition plus a vision-language model that describes the room, all run locally.</span></li>
-      <li><a href="https://github.com/bpdeepak/System-Health-Monitor">System Health Monitor</a><span>MERN services that collect and chart live host metrics, wired together on Docker Compose.</span></li>
-      <li><a href="https://github.com/bpdeepak/SecureMed">SecureMed</a><span>A Solidity ledger for drug provenance, from manufacturer to patient.</span></li>
-      <li><a href="https://github.com/bpdeepak/Digital-Twin">Digital Twin</a><span>A machine-learning twin of storage infrastructure, built to spot trouble and heal it without downtime.</span></li>
+      <li><a href="https://github.com/bpdeepak/XSS_Scanner" target="_blank" rel="noopener noreferrer">XSS Scanner</a><span>A Django scanner for reflected and stored XSS, shipped with a deliberately vulnerable app to test it against.</span></li>
+      <li><a href="https://github.com/bpdeepak/GenAI-Classroom-Attendance-System" target="_blank" rel="noopener noreferrer">Classroom Attendance</a><span>FastAPI and Next.js: face recognition plus a vision-language model that describes the room, all run locally.</span></li>
+      <li><a href="https://github.com/bpdeepak/System-Health-Monitor" target="_blank" rel="noopener noreferrer">System Health Monitor</a><span>MERN services that collect and chart live host metrics, with Prometheus, Grafana and Docker Compose.</span></li>
+      <li><a href="https://github.com/bpdeepak/SecureMed" target="_blank" rel="noopener noreferrer">SecureMed</a><span>A Solidity ledger for drug provenance, from manufacturer to patient.</span></li>
+      <li><a href="https://github.com/bpdeepak/Digital-Twin" target="_blank" rel="noopener noreferrer">Digital Twin</a><span>A machine-learning twin of a storage network, with a MAPE-K loop that predicts failures and heals them without downtime.</span></li>
     </ul>
   </section>
 
   <footer class="section foot" id="contact">
     <h2 class="label">Contact</h2>
-    <p class="foot-lede">The surest way to reach me is on GitHub: open an issue on any repository, or send a message there.</p>
-    <p class="hero-links">
-      <a href="https://github.com/bpdeepak">github.com/bpdeepak</a>
-    </p>
-    <p class="colophon">Static HTML and CSS, no build step, no trackers. Set in Instrument Serif and Inter.</p>
+    <p class="foot-lede">Open to backend and AI systems work. Email is the surest way to reach me.</p>
+    <ul class="contact">
+      <li><span class="contact-k">Email</span><a href="mailto:deepakbp1817@gmail.com">deepakbp1817@gmail.com</a></li>
+      <li><span class="contact-k">LinkedIn</span><a href="https://www.linkedin.com/in/bp-deepak" target="_blank" rel="noopener noreferrer">linkedin.com/in/bp-deepak</a></li>
+      <li><span class="contact-k">GitHub</span><a href="https://github.com/bpdeepak" target="_blank" rel="noopener noreferrer">github.com/bpdeepak</a></li>
+      <li><span class="contact-k">Résumé</span><a href="resume.pdf" download>resume.pdf (PDF, one page)</a></li>
+    </ul>
+    <p class="colophon">Deepak B P · Bengaluru, India · 2026<br>Static HTML and CSS, no build step, no trackers. Instrument Serif and Inter, self-hosted.</p>
   </footer>
 
 </main>
