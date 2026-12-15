@@ -332,13 +332,16 @@ h1 {
 .more a {
   font-family: var(--mono);
   font-size: .82rem;
-  text-decoration: none;
   color: var(--ink);
-  border-bottom: 1px solid var(--line);
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+  text-decoration-color: var(--line);
   justify-self: start;
-  padding-bottom: 1px;
+  width: max-content;
+  max-width: 100%;
 }
-.more a:hover { color: var(--accent); border-bottom-color: var(--accent); }
+.more a:hover { color: var(--accent); text-decoration-color: var(--accent); }
 
 .more span { color: var(--muted); font-size: .92rem; line-height: 1.6; }
 
