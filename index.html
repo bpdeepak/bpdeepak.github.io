@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Deepak B P — backend engineer, Bengaluru</title>
+<meta name="description" content="Deepak B P builds backend systems in Go and Python: identity graphs, streaming pipelines and agents that explain themselves.">
+<meta property="og:title" content="Deepak B P — backend engineer">
+<meta property="og:description" content="Backend systems in Go and Python: identity graphs, streaming pipelines and agents that explain themselves.">
+<meta property="og:type" content="website">
+<meta name="color-scheme" content="light dark">
+<script>
+(function(){
+  try {
+    var s = localStorage.getItem('theme');
+    var d = window.matchMedia('(prefers-color-scheme: dark)').matches;
+    document.documentElement.setAttribute('data-theme', s || (d ? 'dark' : 'light'));
+  } catch (e) {}
+})();
+</script>
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="InstrumentSerif-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="Inter-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="top wrap">
+  <a class="brand" href="#top">bpdeepak</a>
+  <nav class="nav">
+    <a href="#work">Work</a>
+    <a href="#how">How</a>
+    <a href="#contact">Contact</a>
+    <button class="toggle" id="theme" type="button" aria-pressed="false" aria-label="Switch to dark theme">
+      <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.4v2.2M12 19.4v2.2M2.4 12h2.2M19.4 12h2.2M5.2 5.2l1.6 1.6M17.2 17.2l1.6 1.6M18.8 5.2l-1.6 1.6M6.8 17.2l-1.6 1.6"/></svg>
+      <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.2A8.2 8.2 0 0 1 9.8 4a8.4 8.4 0 1 0 10.2 10.2Z"/></svg>
+    </button>
+  </nav>
+</header>
+
+<main id="main" class="wrap">
+
+  <section class="hero" id="top">
+    <p class="eyebrow">Bengaluru, India</p>
+    <h1>Deepak B&nbsp;P</h1>
+    <p class="lede">I build backend systems in Go and Python: event-driven graphs, streaming pipelines, and agents that have to explain what they know.</p>
+    <p class="hero-links">
+      <a href="https://github.com/bpdeepak">GitHub</a>
+      <a href="https://uigs.vercel.app">UIGS, running live</a>
+    </p>
+    <p class="stack">Go · Python · Java · Postgres · Kafka · Neo4j</p>
+  </section>
+
+  <section class="section" id="work">
+    <h2 class="label">Selected work</h2>
+
+    <article class="item">
+      <div class="item-head">
+        <span class="idx">01</span>
+        <h3>Unified Identity Graph System</h3>
+      </div>
+      <p>An identity graph built from W3C Verifiable Credentials. Each credential breaks into atomic claims, so every fact shows which issuer stands behind it, and where two credentials disagree the user decides. Writes go through a transactional outbox, so the graph can be rebuilt from the audit log.</p>
+      <p class="meta">Go · Next.js · Neo4j · RabbitMQ · Postgres · Redis</p>
+      <p class="links"><a href="https://uigs.vercel.app">Live <span aria-hidden="true">↗</span></a><a href="https://github.com/bpdeepak/UIGS">Source</a></p>
+    </article>
+
+    <article class="item">
+      <div class="item-head">
+        <span class="idx">02</span>
+        <h3>Adaptive Business Intelligence</h3>
+      </div>
+      <p>Real-time analytics on e-commerce data. Order history replays onto Redpanda, Go consumers compute one-minute metrics with online anomaly detection, and four gradient-boosted models score demand, churn, fraud and bots, each prediction carrying a SHAP explanation. What it proposes waits for a person to approve.</p>
+      <p class="meta">Go · Python · Postgres · Redpanda · MinIO · LightGBM · SHAP</p>
+      <p class="links"><a href="https://github.com/bpdeepak/adaptive-business-intelligence">Source</a></p>
+    </article>
+
+    <article class="item">
+      <div class="item-head">
+        <span class="idx">03</span>
+        <h3>Athena</h3>
+      </div>
+      <p>LangGraph agents read Jira and Azure DevOps events, keep a living Neo4j graph of the program beside a Pinecone index, and draft risk alerts for someone to approve. Gemini while developing, a local Llama 3 through Ollama for air-gapped demos.</p>
+      <p class="meta">Python · LangGraph · FastAPI · Neo4j · Pinecone · Next.js</p>
+      <p class="links"><a href="https://github.com/bpdeepak/Athena">Source</a></p>
+    </article>
+
+    <article class="item">
+      <div class="item-head">
+        <span class="idx">04</span>
+        <h3>Ethical Sourcing &amp; Provenance Platform</h3>
+      </div>
+      <p>Microservices that trace a product from raw material to finished good: supplier trust scores that move only through events, a hash-chained ledger on every write, and a trace that walks a garment back to the cotton. At phase 2c of 8, so compliance, document AI and the ML services are still ahead.</p>
+      <p class="meta">Java · Spring Boot · Kafka · Keycloak · Kubernetes · React</p>
+      <p class="links"><a href="https://github.com/bpdeepak/Ethical-Sourcing-Provenance-Platform">Source</a></p>
+    </article>
+  </section>
+
+  <section class="section" id="how">
+    <h2 class="label">How I build</h2>
+    <dl class="principles">
+      <div>
+        <dt>State I can rebuild</dt>
+        <dd>Every write goes through an outbox, the log is the source of truth and the graph is a projection. When a read model goes wrong, I rebuild it rather than patch it.</dd>
+      </div>
+      <div>
+        <dt>A number without an explanation is a guess</dt>
+        <dd>Predictions carry SHAP values. The assistant in ABI answers only from numbers it observed or derived, and refuses rather than fill a gap with something plausible.</dd>
+      </div>
+      <div>
+        <dt>The machine proposes, a person decides</dt>
+        <dd>Action queues with mandatory reasons and an audit trail that cannot be edited, in ABI's playbooks and in Athena's approval step.</dd>
+      </div>
+    </dl>
+  </section>
+
+  <section class="section" id="more">
+    <h2 class="label">Also on GitHub</h2>
+    <ul class="more">
+      <li><a href="https://github.com/bpdeepak/XSS_Scanner">XSS Scanner</a><span>A Django scanner for reflected and stored XSS, shipped with a deliberately vulnerable app to test it against.</span></li>
+      <li><a href="https://github.com/bpdeepak/GenAI-Classroom-Attendance-System">Classroom Attendance</a><span>FastAPI and Next.js: face recognition plus a vision-language model that describes the room, all run locally.</span></li>
+      <li><a href="https://github.com/bpdeepak/System-Health-Monitor">System Health Monitor</a><span>MERN services that collect and chart live host metrics, wired together on Docker Compose.</span></li>
+      <li><a href="https://github.com/bpdeepak/SecureMed">SecureMed</a><span>A Solidity ledger for drug provenance, from manufacturer to patient.</span></li>
+      <li><a href="https://github.com/bpdeepak/Digital-Twin">Digital Twin</a><span>A machine-learning twin of storage infrastructure, built to spot trouble and heal it without downtime.</span></li>
+    </ul>
+  </section>
+
+  <footer class="section foot" id="contact">
+    <h2 class="label">Contact</h2>
+    <p class="foot-lede">The surest way to reach me is on GitHub: open an issue on any repository, or send a message there.</p>
+    <p class="hero-links">
+      <a href="https://github.com/bpdeepak">github.com/bpdeepak</a>
+    </p>
+    <p class="colophon">Static HTML and CSS, no build step, no trackers. Set in Instrument Serif, Inter and JetBrains Mono.</p>
+  </footer>
+
+</main>
+
+<script src="main.js" defer></script>
+</body>
+</html>
